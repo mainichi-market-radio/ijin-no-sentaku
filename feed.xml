@@ -5,7 +5,17 @@
 <description><![CDATA[歴史上の人物が、迷い、選び、行動し、その選択が運命をどう変えたのか。人物が置かれた状況、欲望、恐れ、信念、そして結果を、案内役のカズキと問い役のリサの掛け合いで物語としてたどる音声番組です。歴史が得意でなくても大丈夫。物語を追ううちに、その時代のことも自然に分かってきます。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://mainichi-market-radio.github.io/ijin-no-sentaku/cover.jpg"/><itunes:category text="History"/><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>第38回 アイザック・ニュートン「ニュートンの『プリンキピア』は、なぜ出版できたのか？――世界を変えた一冊と、それを支えたハレーの物語」</title>
+<item><title>第39回 杉田玄白「腑分けを見た三人は、翻訳に踏み出した」</title>
+<link>https://ijin-no-sentaku.pages.dev/ep/40/</link><guid isPermaLink="false">ijin-no-sentaku-ep040</guid>
+<pubDate>Mon, 30 Nov 2026 18:40:00 +0900</pubDate><description><![CDATA[1771年、江戸の小塚原で腑分けを見学した杉田玄白は、前野良沢・中川淳庵とともに、オランダ語の解剖書の翻訳に取りかかります。翻訳の中心を支えた良沢をはじめ、何人もの人が力を合わせて1774年に『解体新書』が出版されるまでと、玄白の回想録『蘭学事始』が後の時代に伝わった経過をたどります。
+
+ご注意：刑死者の解剖（腑分け）に触れます。刺激的な描写は避け、必要な事実だけを伝えます。玄白らの言葉や心情は記録に残っておらず断定できないため、創作しません。
+
+台本は、史料や研究をもとにAIが作成し、史実の確認と表現の審査を経て、AI音声で読み上げています。
+登場するカズキとリサは架空の人物です。実在の人物の声や話し方をまねたものではありません。
+史料から分からないこと（人物の心の中など）は断定せず、研究者の間で見方が分かれている点はそのように紹介しています。]]></description>
+<enclosure url="https://mainichi-market-radio.github.io/ijin-no-sentaku/episodes/ep040.mp3" length="4917123" type="audio/mpeg"/>
+<itunes:episode>39</itunes:episode><itunes:duration>615</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item><item><title>第38回 アイザック・ニュートン「ニュートンの『プリンキピア』は、なぜ出版できたのか？――世界を変えた一冊と、それを支えたハレーの物語」</title>
 <link>https://ijin-no-sentaku.pages.dev/ep/39/</link><guid isPermaLink="false">ijin-no-sentaku-ep039</guid>
 <pubDate>Sun, 29 Nov 2026 18:39:00 +0900</pubDate><description><![CDATA[1684年、ハレーがケンブリッジのニュートンを訪ねたことをきっかけに、ニュートンの運動の研究は『プリンキピア』として1687年に刊行されます。フックとの先取権をめぐる争いで第3巻の出版が危ぶまれたことや、出版費用をハレーが引き受けた経緯を、ニュートンを支えたハレーの働きに注目してたどります。
 
