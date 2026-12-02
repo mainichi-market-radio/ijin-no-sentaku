@@ -5,7 +5,15 @@
 <description><![CDATA[歴史上の人物が、迷い、選び、行動し、その選択が運命をどう変えたのか。人物が置かれた状況、欲望、恐れ、信念、そして結果を、案内役のカズキと問い役のリサの掛け合いで物語としてたどる音声番組です。歴史が得意でなくても大丈夫。物語を追ううちに、その時代のことも自然に分かってきます。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://mainichi-market-radio.github.io/ijin-no-sentaku/cover.jpg"/><itunes:category text="History"/><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>第40回 吉田松陰「黒船に乗り込んだ男。アメリカに行けなかった、その先に」</title>
+<item><title>第41回 ルイ・ブライユ「12個の点を6個に。15歳の少年が世界の文字を変えた」</title>
+<link>https://ijin-no-sentaku.pages.dev/ep/42/</link><guid isPermaLink="false">ijin-no-sentaku-ep042</guid>
+<pubDate>Wed, 02 Dec 2026 18:42:00 +0900</pubDate><description><![CDATA[たった6つの点で、手紙も、小説も、楽譜も読み書きできる。そんな仕組みを考えたのは、15歳のフランスの少年だった。幼い頃の事故で視力を失ったルイ・ブライユは、学校で出会った12点式の文字を、自分たちの指先に合うように作り変えた。ところが、便利になったはずの文字を、学校の大人たちは禁止してしまう。生徒たちはなぜ、その文字を手放さなかったのか。6つの小さな点が、世界を変えるまでの物語。
+
+台本は、史料や研究をもとにAIが作成し、史実の確認と表現の審査を経て、AI音声で読み上げています。
+登場するカズキとリサは架空の人物です。実在の人物の声や話し方をまねたものではありません。
+史料から分からないこと（人物の心の中など）は断定せず、研究者の間で見方が分かれている点はそのように紹介しています。]]></description>
+<enclosure url="https://mainichi-market-radio.github.io/ijin-no-sentaku/episodes/ep042.mp3" length="6637025" type="audio/mpeg"/>
+<itunes:episode>41</itunes:episode><itunes:duration>830</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item><item><title>第40回 吉田松陰「黒船に乗り込んだ男。アメリカに行けなかった、その先に」</title>
 <link>https://ijin-no-sentaku.pages.dev/ep/41/</link><guid isPermaLink="false">ijin-no-sentaku-ep041</guid>
 <pubDate>Tue, 01 Dec 2026 18:41:00 +0900</pubDate><description><![CDATA[外国の軍艦が日本にやってきたとき、その船に乗せてほしいと頼みに行った若者がいた。吉田松陰、23歳。外国への渡航が禁じられていた時代に、なぜ彼はそこまでして海の向こうへ行こうとしたのか。失敗に終わった密航計画、一緒に海を渡ろうとした同志との別れ、そして牢屋の中で始まった不思議な授業。後の日本を動かすことになる、一人の若者の物語。
 
