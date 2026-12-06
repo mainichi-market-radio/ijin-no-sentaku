@@ -5,7 +5,17 @@
 <description><![CDATA[歴史上の人物が、迷い、選び、行動し、その選択が運命をどう変えたのか。人物が置かれた状況、欲望、恐れ、信念、そして結果を、案内役のカズキと問い役のリサの掛け合いで物語としてたどる音声番組です。歴史が得意でなくても大丈夫。物語を追ううちに、その時代のことも自然に分かってきます。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://mainichi-market-radio.github.io/ijin-no-sentaku/cover.jpg"/><itunes:category text="History"/><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>第44回 マハトマ・ガンジー「ガンジーの塩の行進 ― たったひと握りの塩が、なぜ歴史を動かしたのか」</title>
+<item><title>第45回 ベートーヴェン「ハイリゲンシュタットの遺書――芸術が引き止めた10月6日と、希望を失った10月10日」</title>
+<link>https://ijin-no-sentaku.pages.dev/ep/46/</link><guid isPermaLink="false">ijin-no-sentaku-ep046</guid>
+<pubDate>Sun, 06 Dec 2026 18:46:00 +0900</pubDate><description><![CDATA[1802年10月、32歳になる年のベートーヴェンは、ウィーン近郊で二人の弟に宛てて長い文章を書きました。耳の病と孤独に苦しみ、命を絶つことさえ考えたこと、そして自分を引き止めたのは芸術だったことが記されています。4日後の10月10日には、回復への希望を失ったという追記も残りました。引き止められたことと、希望を失ったこと、その両方が残る二つの日付をたどります。
+
+ご注意：自殺を考えたことに触れます。具体的な方法には触れません。つらい気持ちを抱えているときは、身近な人や、お住まいの地域の相談窓口に話してみてください。本人の心の中は、記録に書かれた範囲を超えて断定しません。
+
+台本は、史料や研究をもとにAIが作成し、史実の確認と表現の審査を経て、AI音声で読み上げています。
+登場するカズキとリサは架空の人物です。実在の人物の声や話し方をまねたものではありません。
+史料から分からないこと（人物の心の中など）は断定せず、研究者の間で見方が分かれている点はそのように紹介しています。]]></description>
+<enclosure url="https://mainichi-market-radio.github.io/ijin-no-sentaku/episodes/ep046.mp3" length="7985989" type="audio/mpeg"/>
+<itunes:episode>45</itunes:episode><itunes:duration>998</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item><item><title>第44回 マハトマ・ガンジー「ガンジーの塩の行進 ― たったひと握りの塩が、なぜ歴史を動かしたのか」</title>
 <link>https://ijin-no-sentaku.pages.dev/ep/45/</link><guid isPermaLink="false">ijin-no-sentaku-ep045</guid>
 <pubDate>Sat, 05 Dec 2026 18:45:00 +0900</pubDate><description><![CDATA[海水から自分で塩を作ることが法律違反だった1930年のインド。ガンジーは総督に手紙で知らせたうえで、78人の同行者とともに約390キロを歩き、海辺で塩を手にしました。逮捕後も続いた抗議、そして独立までの17年。たったひと握りの塩が人々を動かした理由を、暴力を使わない抵抗という選び方からたどります。
 
