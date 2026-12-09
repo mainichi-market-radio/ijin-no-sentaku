@@ -5,7 +5,15 @@
 <description><![CDATA[歴史上の人物が、迷い、選び、行動し、その選択が運命をどう変えたのか。人物が置かれた状況、欲望、恐れ、信念、そして結果を、案内役のカズキと問い役のリサの掛け合いで物語としてたどる音声番組です。歴史が得意でなくても大丈夫。物語を追ううちに、その時代のことも自然に分かってきます。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://mainichi-market-radio.github.io/ijin-no-sentaku/cover.jpg"/><itunes:category text="History"/><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>第51回 ライト兄弟「50年先だと思った空を、2年で飛んだ兄弟」</title>
+<item><title>第52回 安藤百福「ラーメンを待つ3分間に、47歳の男の1年がある」</title>
+<link>https://ijin-no-sentaku.pages.dev/ep/53/</link><guid isPermaLink="false">ijin-no-sentaku-ep053</guid>
+<pubDate>Wed, 09 Dec 2026 18:53:00 +0900</pubDate><description><![CDATA[47歳で財産のほとんどを失った実業家・安藤百福。再起の舞台は、自宅の裏庭に建てた小さな小屋だった。目指したのは、お湯を注ぐだけで食べられるラーメン。しかし、保存できる麺とすぐに食べられる麺を両立させるのは難しかった。突破口は、妻が揚げていた天ぷら。約1年の試行錯誤と、発売後に待っていた意外な壁をたどる。
+
+台本は、史料や研究をもとにAIが作成し、史実の確認と表現の審査を経て、AI音声で読み上げています。
+登場するカズキとリサは架空の人物です。実在の人物の声や話し方をまねたものではありません。
+史料から分からないこと（人物の心の中など）は断定せず、研究者の間で見方が分かれている点はそのように紹介しています。]]></description>
+<enclosure url="https://mainichi-market-radio.github.io/ijin-no-sentaku/episodes/ep053.mp3" length="5296003" type="audio/mpeg"/>
+<itunes:episode>52</itunes:episode><itunes:duration>662</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item><item><title>第51回 ライト兄弟「50年先だと思った空を、2年で飛んだ兄弟」</title>
 <link>https://ijin-no-sentaku.pages.dev/ep/52/</link><guid isPermaLink="false">ijin-no-sentaku-ep052</guid>
 <pubDate>Wed, 09 Dec 2026 18:52:00 +0900</pubDate><description><![CDATA[1901年、自転車店を営むライト兄弟は、グライダーの実験に失敗する。兄は人間が飛べるのは50年も先だと悲観したという。だが、兄弟は失敗を繰り返す代わりに、計算の前提そのものを見直した。店の奥に小さな風洞を作り、翼の模型を次々と試す。そして1903年12月17日、歴史を変える12秒が訪れる。ひらめきだけではなく、疑問と測定と協力が空への扉を開いた物語。
 
