@@ -5,7 +5,17 @@
 <description><![CDATA[歴史上の人物が、迷い、選び、行動し、その選択が運命をどう変えたのか。人物が置かれた状況、欲望、恐れ、信念、そして結果を、案内役のカズキと問い役のリサの掛け合いで物語としてたどる音声番組です。歴史が得意でなくても大丈夫。物語を追ううちに、その時代のことも自然に分かってきます。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://mainichi-market-radio.github.io/ijin-no-sentaku/cover.jpg"/><itunes:category text="History"/><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>第61回 坂本龍馬「すべてを捨てた、その先に何があったのか ―― 坂本龍馬、28歳の脱藩」</title>
+<item><title>第62回 スティーブ・ジョブズ「なぜジョブズは、7割を捨てたのか？ ―― 会社の危機に直面した42歳の選択」</title>
+<link>https://ijin-no-sentaku.pages.dev/ep/63/</link><guid isPermaLink="false">ijin-no-sentaku-ep063</guid>
+<pubDate>Thu, 10 Dec 2026 19:03:00 +0900</pubDate><description><![CDATA[自分がつくった会社から追われた男。およそ12年後、その会社は経営危機に陥り、男は再び経営の中心に立つことになる。しかし、彼が選んだのは、新しいことを始めることではなく、これから開発する予定だった製品の7割をやめることだった。なぜ、赤字の会社で売るものを減らすのか。あなたなら、何を残しますか？
+
+ご注意：人の死にふれる内容があります。
+
+台本は、史料や研究をもとにAIが作成し、史実の確認と表現の審査を経て、AI音声で読み上げています。
+登場するカズキとリサは架空の人物です。実在の人物の声や話し方をまねたものではありません。
+史料から分からないこと（人物の心の中など）は断定せず、研究者の間で見方が分かれている点はそのように紹介しています。]]></description>
+<enclosure url="https://mainichi-market-radio.github.io/ijin-no-sentaku/episodes/ep063.mp3" length="6961153" type="audio/mpeg"/>
+<itunes:episode>62</itunes:episode><itunes:duration>870</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item><item><title>第61回 坂本龍馬「すべてを捨てた、その先に何があったのか ―― 坂本龍馬、28歳の脱藩」</title>
 <link>https://ijin-no-sentaku.pages.dev/ep/62/</link><guid isPermaLink="false">ijin-no-sentaku-ep062</guid>
 <pubDate>Thu, 10 Dec 2026 19:02:00 +0900</pubDate><description><![CDATA[もし、今いる場所を離れることで、仕事も、家族の安心も、仲間からの信用も失うとしたら、それでもあなたは踏み出せるだろうか。1862年の春、数え年28歳の坂本龍馬は、藩の許しを得ずに土佐を出た。しかし、その先に待っていたのは、華々しい活躍ではなかった。行き先を失い、仲間からも警戒されたと伝わる龍馬。後に時代を動かす男となる彼の、先の見えない選択をたどる。
 
