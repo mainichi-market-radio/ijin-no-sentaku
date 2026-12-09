@@ -5,7 +5,17 @@
 <description><![CDATA[歴史上の人物が、迷い、選び、行動し、その選択が運命をどう変えたのか。人物が置かれた状況、欲望、恐れ、信念、そして結果を、案内役のカズキと問い役のリサの掛け合いで物語としてたどる音声番組です。歴史が得意でなくても大丈夫。物語を追ううちに、その時代のことも自然に分かってきます。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://mainichi-market-radio.github.io/ijin-no-sentaku/cover.jpg"/><itunes:category text="History"/><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>第62回 スティーブ・ジョブズ「なぜジョブズは、7割を捨てたのか？ ―― 会社の危機に直面した42歳の選択」</title>
+<item><title>第63回 紫式部「天才なのに、賢さを隠した女 ―― なじめない場所で、どう生きるか」</title>
+<link>https://ijin-no-sentaku.pages.dev/ep/64/</link><guid isPermaLink="false">ijin-no-sentaku-ep064</guid>
+<pubDate>Thu, 10 Dec 2026 19:04:00 +0900</pubDate><description><![CDATA[大河ドラマ『光る君へ』の主人公・まひろのモデル、紫式部。『源氏物語』の作者として知られながら、宮中では「一」という字さえ書いてみせないようにしていたという。なぜ漢学の知識を隠したのか。なじめない場所に戻り、才能を使う相手を選んだ彼女の姿から、現代にも通じる生き方を考える。あなたなら、どうしますか？
+
+ご注意：人の死にふれる内容があります。
+
+台本は、史料や研究をもとにAIが作成し、史実の確認と表現の審査を経て、AI音声で読み上げています。
+登場するカズキとリサは架空の人物です。実在の人物の声や話し方をまねたものではありません。
+史料から分からないこと（人物の心の中など）は断定せず、研究者の間で見方が分かれている点はそのように紹介しています。]]></description>
+<enclosure url="https://mainichi-market-radio.github.io/ijin-no-sentaku/episodes/ep064.mp3" length="7811909" type="audio/mpeg"/>
+<itunes:episode>63</itunes:episode><itunes:duration>976</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item><item><title>第62回 スティーブ・ジョブズ「なぜジョブズは、7割を捨てたのか？ ―― 会社の危機に直面した42歳の選択」</title>
 <link>https://ijin-no-sentaku.pages.dev/ep/63/</link><guid isPermaLink="false">ijin-no-sentaku-ep063</guid>
 <pubDate>Thu, 10 Dec 2026 19:03:00 +0900</pubDate><description><![CDATA[自分がつくった会社から追われた男。およそ12年後、その会社は経営危機に陥り、男は再び経営の中心に立つことになる。しかし、彼が選んだのは、新しいことを始めることではなく、これから開発する予定だった製品の7割をやめることだった。なぜ、赤字の会社で売るものを減らすのか。あなたなら、何を残しますか？
 
