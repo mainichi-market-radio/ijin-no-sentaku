@@ -5,7 +5,17 @@
 <description><![CDATA[歴史上の人物が、迷い、選び、行動し、その選択が運命をどう変えたのか。人物が置かれた状況、欲望、恐れ、信念、そして結果を、案内役のカズキと問い役のリサの掛け合いで物語としてたどる音声番組です。歴史が得意でなくても大丈夫。物語を追ううちに、その時代のことも自然に分かってきます。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://mainichi-market-radio.github.io/ijin-no-sentaku/cover.jpg"/><itunes:category text="History"/><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>第53回 ジョン万次郎「帰ることが、いちばん危険な冒険だった」</title>
+<item><title>第54回 ウォーレン・バフェット「12.5セントで会社を買う男――ウォーレン・バフェット、20年の誤算」</title>
+<link>https://ijin-no-sentaku.pages.dev/ep/55/</link><guid isPermaLink="false">ijin-no-sentaku-ep055</guid>
+<pubDate>Wed, 09 Dec 2026 18:55:00 +0900</pubDate><description><![CDATA[1964年、投資家ウォーレン・バフェットは、株式の買い取り価格をめぐるわずかな食い違いから、売るはずだった会社の株を買い増すことにしました。翌年、繊維会社バークシャー・ハサウェイの経営権を取得します。しかし、繊維事業は1985年に閉鎖されました。後に世界的な企業となった会社の出発点にあった判断の誤りをたどり、感情と目的、そして選択を見直すことの難しさを考えます。
+
+ご注意：買収時の経緯と感情は本人の後年の回顧に基づく。本人の未記録の会話や心理は創作しない。金額は当時の米ドル。解説者の身近な例は仮定として扱う。
+
+台本は、史料や研究をもとにAIが作成し、史実の確認と表現の審査を経て、AI音声で読み上げています。
+登場するカズキとリサは架空の人物です。実在の人物の声や話し方をまねたものではありません。
+史料から分からないこと（人物の心の中など）は断定せず、研究者の間で見方が分かれている点はそのように紹介しています。]]></description>
+<enclosure url="https://mainichi-market-radio.github.io/ijin-no-sentaku/episodes/ep055.mp3" length="6249368" type="audio/mpeg"/>
+<itunes:episode>54</itunes:episode><itunes:duration>781</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item><item><title>第53回 ジョン万次郎「帰ることが、いちばん危険な冒険だった」</title>
 <link>https://ijin-no-sentaku.pages.dev/ep/54/</link><guid isPermaLink="false">ijin-no-sentaku-ep054</guid>
 <pubDate>Wed, 09 Dec 2026 18:54:00 +0900</pubDate><description><![CDATA[無人島で143日間を生き延びた漁師の少年、万次郎。アメリカの船長に救われ、英語や航海術を学び、仕事を手に入れた。ところが、彼が次に目指したのは、帰国しても無事でいられる保証のない日本だった。金鉱で帰国資金を稼ぎ、太平洋を渡った青年が持ち帰ったものとは。二つの故郷を持った男の物語。
 
