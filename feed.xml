@@ -5,7 +5,17 @@
 <description><![CDATA[歴史上の人物が、迷い、選び、行動し、その選択が運命をどう変えたのか。人物が置かれた状況、欲望、恐れ、信念、そして結果を、案内役のカズキと問い役のリサの掛け合いで物語としてたどる音声番組です。歴史が得意でなくても大丈夫。物語を追ううちに、その時代のことも自然に分かってきます。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://mainichi-market-radio.github.io/ijin-no-sentaku/cover.jpg"/><itunes:category text="History"/><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>第78回 本田宗一郎「会社がつぶれそうなのに、世界一を宣言した男」</title>
+<item><title>第79回 アンリ・デュナン「赤十字を生んだ男は、なぜすべてを失ったのか」</title>
+<link>https://ijin-no-sentaku.pages.dev/ep/80/</link><guid isPermaLink="false">ijin-no-sentaku-ep080</guid>
+<pubDate>Sun, 13 Dec 2026 19:20:00 +0900</pubDate><description><![CDATA[実業家アンリ・デュナンは、仕事の旅の途中で、戦いで傷ついた大勢の兵士を目にしました。足を止めた経験は赤十字につながりますが、本人はやがて財産を失い、世間から忘れられていきます。目の前の人を見たとき、あなたなら、どうしますか？
+
+ご注意：戦争、負傷者、人の死に触れる内容があります。
+
+台本は、史料や研究をもとにAIが作成し、史実の確認と表現の審査を経て、AI音声で読み上げています。
+登場するカズキとリサは架空の人物です。実在の人物の声や話し方をまねたものではありません。
+史料から分からないこと（人物の心の中など）は断定せず、研究者の間で見方が分かれている点はそのように紹介しています。]]></description>
+<enclosure url="https://mainichi-market-radio.github.io/ijin-no-sentaku/episodes/ep080.mp3" length="4728624" type="audio/mpeg"/>
+<itunes:episode>79</itunes:episode><itunes:duration>591</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item><item><title>第78回 本田宗一郎「会社がつぶれそうなのに、世界一を宣言した男」</title>
 <link>https://ijin-no-sentaku.pages.dev/ep/79/</link><guid isPermaLink="false">ijin-no-sentaku-ep079</guid>
 <pubDate>Sat, 12 Dec 2026 19:19:00 +0900</pubDate><description><![CDATA[1954年、経営危機の中で、本田宗一郎は世界最高峰のオートバイレースへの挑戦を宣言しました。実際に見たヨーロッパとの差は圧倒的でした。大きな夢と無謀な挑戦の境目で、あなたなら、どうしますか？
 
