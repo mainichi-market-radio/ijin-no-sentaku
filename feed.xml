@@ -5,7 +5,17 @@
 <description><![CDATA[歴史上の人物が、迷い、選び、行動し、その選択が運命をどう変えたのか。人物が置かれた状況、欲望、恐れ、信念、そして結果を、案内役のカズキと問い役のリサの掛け合いで物語としてたどる音声番組です。歴史が得意でなくても大丈夫。物語を追ううちに、その時代のことも自然に分かってきます。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://mainichi-market-radio.github.io/ijin-no-sentaku/cover.jpg"/><itunes:category text="History"/><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>第87回 ジョン・ハリソン「動いたのに、作り直した時計」</title>
+<item><title>第88回 アガサ・クリスティ「返ってきた原稿 ―― 「ミステリーの女王」が、まだ誰でもなかったころ」</title>
+<link>https://ijin-no-sentaku.pages.dev/ep/89/</link><guid isPermaLink="false">ijin-no-sentaku-ep089</guid>
+<pubDate>Wed, 16 Dec 2026 19:29:00 +0900</pubDate><description><![CDATA[「ミステリーの女王」と呼ばれるイギリスの作家、アガサ・クリスティ。学校にはほとんど通わず、最初の推理小説は、いくつもの出版社から送り返された。病院の薬局で働きながら書いた一冊が、どうやって世に出たのか。そして人生でもっとも苦しい時期に、彼女は何を選んだのか。断られ続けても書くことを選んだ姿から、「続けること」の意味を考える。あなたなら、どうしますか？
+
+ご注意：戦争と、家族の死・病気にふれる内容があります。
+
+台本は、史料や研究をもとにAIが作成し、史実の確認と表現の審査を経て、AI音声で読み上げています。
+登場するカズキとリサは架空の人物です。実在の人物の声や話し方をまねたものではありません。
+史料から分からないこと（人物の心の中など）は断定せず、研究者の間で見方が分かれている点はそのように紹介しています。]]></description>
+<enclosure url="https://mainichi-market-radio.github.io/ijin-no-sentaku/episodes/ep089.mp3" length="7097407" type="audio/mpeg"/>
+<itunes:episode>88</itunes:episode><itunes:duration>887</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item><item><title>第87回 ジョン・ハリソン「動いたのに、作り直した時計」</title>
 <link>https://ijin-no-sentaku.pages.dev/ep/88/</link><guid isPermaLink="false">ijin-no-sentaku-ep088</guid>
 <pubDate>Tue, 15 Dec 2026 19:28:00 +0900</pubDate><description><![CDATA[時計がたった4分狂うだけで、船が100キロ以上も道に迷う。18世紀、そんな難問を解決するため、イギリスは最高2万ポンドの賞金を用意しました。挑んだのは、一人の大工、ジョン・ハリソン。最初の時計は海の上で成果を上げました。しかし、彼はさらに新しい時計を作る道を選びます。一度成功したものを、なぜ作り直すのか。40年以上にわたる挑戦から、完成とは何かを考えます。
 
