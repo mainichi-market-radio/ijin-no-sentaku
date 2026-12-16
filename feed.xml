@@ -5,7 +5,17 @@
 <description><![CDATA[歴史上の人物が、迷い、選び、行動し、その選択が運命をどう変えたのか。人物が置かれた状況、欲望、恐れ、信念、そして結果を、案内役のカズキと問い役のリサの掛け合いで物語としてたどる音声番組です。歴史が得意でなくても大丈夫。物語を追ううちに、その時代のことも自然に分かってきます。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://mainichi-market-radio.github.io/ijin-no-sentaku/cover.jpg"/><itunes:category text="History"/><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>第90回 ガウディ「完成を見られない仕事 ―― ガウディはなぜ、未来に託したのか」</title>
+<item><title>第91回 ダンテ「帰れない町へ ―― 故郷を失った詩人が、世界に残したもの」</title>
+<link>https://ijin-no-sentaku.pages.dev/ep/92/</link><guid isPermaLink="false">ijin-no-sentaku-ep092</guid>
+<pubDate>Wed, 16 Dec 2026 19:32:00 +0900</pubDate><description><![CDATA[世界文学の最高傑作の一つとされる『神曲』。その作者ダンテは、政治争いに巻き込まれ、故郷フィレンツェを追放された。十数年後、ようやく示された帰郷の条件を、彼は拒絶する。なぜ、そこまでして名誉を守ろうとしたのか。そして、故郷を追われた詩人は、なぜ故郷の言葉で壮大な物語を書いたのか。700年の時を超えて、居場所と尊厳、そして言葉の持つ力について考える。
+
+ご注意：追放、火あぶりの刑、死にふれます。
+
+台本は、史料や研究をもとにAIが作成し、史実の確認と表現の審査を経て、AI音声で読み上げています。
+登場するカズキとリサは架空の人物です。実在の人物の声や話し方をまねたものではありません。
+史料から分からないこと（人物の心の中など）は断定せず、研究者の間で見方が分かれている点はそのように紹介しています。]]></description>
+<enclosure url="https://mainichi-market-radio.github.io/ijin-no-sentaku/episodes/ep092.mp3" length="8849283" type="audio/mpeg"/>
+<itunes:episode>91</itunes:episode><itunes:duration>1106</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item><item><title>第90回 ガウディ「完成を見られない仕事 ―― ガウディはなぜ、未来に託したのか」</title>
 <link>https://ijin-no-sentaku.pages.dev/ep/91/</link><guid isPermaLink="false">ijin-no-sentaku-ep091</guid>
 <pubDate>Wed, 16 Dec 2026 19:31:00 +0900</pubDate><description><![CDATA[着工から140年以上が過ぎても建設が続くサグラダ・ファミリア。建築家ガウディが生前に完成を見届けた塔は、わずか一本だった。自然から学んだ建築技術、資金不足、戦争で壊された模型、そして仕事を引き継いだ人々。自分が完成を見られない仕事に、人生を懸けられるか。あなたなら、どうしますか？
 
