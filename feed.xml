@@ -5,7 +5,17 @@
 <description><![CDATA[歴史上の人物が、迷い、選び、行動し、その選択が運命をどう変えたのか。人物が置かれた状況、欲望、恐れ、信念、そして結果を、案内役のカズキと問い役のリサの掛け合いで物語としてたどる音声番組です。歴史が得意でなくても大丈夫。物語を追ううちに、その時代のことも自然に分かってきます。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://mainichi-market-radio.github.io/ijin-no-sentaku/cover.jpg"/><itunes:category text="History"/><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>第93回 伊藤博文「留学半年で帰国せよ？ ―― 足軽の子が国家のルールをつくるまで」</title>
+<item><title>第94回 河井継之助「戦わないための力が、なぜ戦争を招いたのか ―― 河井継之助と中立の代償」</title>
+<link>https://ijin-no-sentaku.pages.dev/ep/95/</link><guid isPermaLink="false">ijin-no-sentaku-ep095</guid>
+<pubDate>Sun, 20 Dec 2026 19:35:00 +0900</pubDate><description><![CDATA[戊辰戦争のさなか、新政府にも旧幕府側にも従わない道を探した長岡藩の家老、河井継之助。藩政改革に取り組み、戦争を避けるために交渉に臨んだ彼は、なぜ戦う道を選んだのか。中立、信頼、指導者の責任を歴史から考える。
+
+ご注意：戦争と人の死にふれる内容があります。
+
+台本は、史料や研究をもとにAIが作成し、史実の確認と表現の審査を経て、AI音声で読み上げています。
+登場するカズキとリサは架空の人物です。実在の人物の声や話し方をまねたものではありません。
+史料から分からないこと（人物の心の中など）は断定せず、研究者の間で見方が分かれている点はそのように紹介しています。]]></description>
+<enclosure url="https://mainichi-market-radio.github.io/ijin-no-sentaku/episodes/ep095.mp3" length="6302240" type="audio/mpeg"/>
+<itunes:episode>94</itunes:episode><itunes:duration>788</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item><item><title>第93回 伊藤博文「留学半年で帰国せよ？ ―― 足軽の子が国家のルールをつくるまで」</title>
 <link>https://ijin-no-sentaku.pages.dev/ep/94/</link><guid isPermaLink="false">ijin-no-sentaku-ep094</guid>
 <pubDate>Sat, 19 Dec 2026 19:34:00 +0900</pubDate><description><![CDATA[外国を排斥する思想に近かった若者が海を渡り、やがて憲法制定の中心人物になる。二つの留学を通して、知識と判断、そして権力の関係を考える。
 
