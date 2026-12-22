@@ -5,7 +5,17 @@
 <description><![CDATA[歴史上の人物が、迷い、選び、行動し、その選択が運命をどう変えたのか。人物が置かれた状況、欲望、恐れ、信念、そして結果を、案内役のカズキと問い役のリサの掛け合いで物語としてたどる音声番組です。歴史が得意でなくても大丈夫。物語を追ううちに、その時代のことも自然に分かってきます。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://mainichi-market-radio.github.io/ijin-no-sentaku/cover.jpg"/><itunes:category text="History"/><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>第95回 アダム・スミス「お金もうけだけで、社会は豊かになるのか？ ―― 暇つぶしから約12年、『国富論』を書いた男」</title>
+<item><title>第96回 佐久間象山「天才はなぜ、もう一度生徒になったのか ―― 幕末の万能型天才・佐久間象山」</title>
+<link>https://ijin-no-sentaku.pages.dev/ep/97/</link><guid isPermaLink="false">ijin-no-sentaku-ep097</guid>
+<pubDate>Tue, 22 Dec 2026 19:37:00 +0900</pubDate><description><![CDATA[数え年15歳で中国の難解な古典を読みこなし、20歳で年間100編の漢文を書き、30代からオランダ語を学んで、ガラスの製造や電気通信、地震予知の研究にまで挑んだ男。勝海舟、吉田松陰、坂本龍馬らが学んだ幕末の天才、佐久間象山。これほどの才能を持つ人物は、なぜ新しい学問に挑み、なぜ時代と衝突したのか。天才の選択から、学ぶことの本質を考える。
+
+ご注意：人の死（暗殺）にふれる内容があります。
+
+台本は、史料や研究をもとにAIが作成し、史実の確認と表現の審査を経て、AI音声で読み上げています。
+登場するカズキとリサは架空の人物です。実在の人物の声や話し方をまねたものではありません。
+史料から分からないこと（人物の心の中など）は断定せず、研究者の間で見方が分かれている点はそのように紹介しています。]]></description>
+<enclosure url="https://mainichi-market-radio.github.io/ijin-no-sentaku/episodes/ep097.mp3" length="11119847" type="audio/mpeg"/>
+<itunes:episode>96</itunes:episode><itunes:duration>1390</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item><item><title>第95回 アダム・スミス「お金もうけだけで、社会は豊かになるのか？ ―― 暇つぶしから約12年、『国富論』を書いた男」</title>
 <link>https://ijin-no-sentaku.pages.dev/ep/96/</link><guid isPermaLink="false">ijin-no-sentaku-ep096</guid>
 <pubDate>Mon, 21 Dec 2026 19:36:00 +0900</pubDate><description><![CDATA[経済学の父アダム・スミス。大学教授の職を辞し、旅先で書き始めた本は、約12年後に『国富論』として世に出た。分業、自由な取引、見えざる手。そして人間の共感と教育。経済の豊かさと人間の豊かさは同じなのか。一冊の本が生まれるまでの歩みをたどり、その思想を読み解く。
 
