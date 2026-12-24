@@ -5,7 +5,17 @@
 <description><![CDATA[歴史上の人物が、迷い、選び、行動し、その選択が運命をどう変えたのか。人物が置かれた状況、欲望、恐れ、信念、そして結果を、案内役のカズキと問い役のリサの掛け合いで物語としてたどる音声番組です。歴史が得意でなくても大丈夫。物語を追ううちに、その時代のことも自然に分かってきます。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://mainichi-market-radio.github.io/ijin-no-sentaku/cover.jpg"/><itunes:category text="History"/><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>第97回 イブン・スィーナー「世界を頭の中に持っていた男 ―― 千年前の万能型天才・イブン・スィーナー」</title>
+<item><title>第98回 クリント・イーストウッド「40歳、スターは新人に戻った」</title>
+<link>https://ijin-no-sentaku.pages.dev/ep/99/</link><guid isPermaLink="false">ijin-no-sentaku-ep099</guid>
+<pubDate>Thu, 24 Dec 2026 19:39:00 +0900</pubDate><description><![CDATA[2026年12月22日、96歳で亡くなったクリント・イーストウッド。世界的な映画スターだった彼は、40歳のとき、監督組合の定める最低報酬で初めての映画監督を引き受けました。なぜ、すでに手にしていた成功に満足せず、新人になる道を選んだのでしょうか。半世紀を超える監督人生から、仕事の価値と創造する自由について考えます。
+
+ご注意：2026年12月に亡くなったクリント・イーストウッドさんを追悼する回です。
+
+台本は、史料や研究をもとにAIが作成し、史実の確認と表現の審査を経て、AI音声で読み上げています。
+登場するカズキとリサは架空の人物です。実在の人物の声や話し方をまねたものではありません。
+史料から分からないこと（人物の心の中など）は断定せず、研究者の間で見方が分かれている点はそのように紹介しています。]]></description>
+<enclosure url="https://mainichi-market-radio.github.io/ijin-no-sentaku/episodes/ep099.mp3" length="8200402" type="audio/mpeg"/>
+<itunes:episode>98</itunes:episode><itunes:duration>1025</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item><item><title>第97回 イブン・スィーナー「世界を頭の中に持っていた男 ―― 千年前の万能型天才・イブン・スィーナー」</title>
 <link>https://ijin-no-sentaku.pages.dev/ep/98/</link><guid isPermaLink="false">ijin-no-sentaku-ep098</guid>
 <pubDate>Wed, 23 Dec 2026 19:38:00 +0900</pubDate><description><![CDATA[10代で君主の治療に携わり、医学、数学、天文学、哲学を横断した天才、イブン・スィーナー。王朝の崩壊によって故郷を離れ、政治に巻き込まれながらも、後世に何百年も読み継がれる医学書と哲学書を残した。その驚異的な知性と、居場所を失っても学び、書き続けた生涯をたどる。
 
