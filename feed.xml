@@ -5,7 +5,15 @@
 <description><![CDATA[歴史上の人物が、迷い、選び、行動し、その選択が運命をどう変えたのか。人物が置かれた状況、欲望、恐れ、信念、そして結果を、案内役のカズキと問い役のリサの掛け合いで物語としてたどる音声番組です。歴史が得意でなくても大丈夫。物語を追ううちに、その時代のことも自然に分かってきます。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://mainichi-market-radio.github.io/ijin-no-sentaku/cover.jpg"/><itunes:category text="History"/><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>第100回 三島億二郎「戦に反対した男は、なぜ河井継之助に従ったのか ―― 戦のあとの町に灯りをともす」</title>
+<item><title>第102回 根津嘉一郎「川の手前で止まった線路」</title>
+<link>https://ijin-no-sentaku.pages.dev/ep/103/</link><guid isPermaLink="false">ijin-no-sentaku-ep103</guid>
+<pubDate>Mon, 28 Dec 2026 19:43:00 +0900</pubDate><description><![CDATA[1905年、経営難の東武鉄道を引き受けた初代・根津嘉一郎。線路は利根川の手前で止まっていた。借金を返すのが先か、それとも橋を架けるのが先か。明治の織物産業と鉄道の関係をひもときながら、節約と投資、決断のリスク、富の社会還元を考える。
+
+台本は、史料や研究をもとにAIが作成し、史実の確認と表現の審査を経て、AI音声で読み上げています。
+登場するカズキとリサは架空の人物です。実在の人物の声や話し方をまねたものではありません。
+史料から分からないこと（人物の心の中など）は断定せず、研究者の間で見方が分かれている点はそのように紹介しています。]]></description>
+<enclosure url="https://mainichi-market-radio.github.io/ijin-no-sentaku/episodes/ep103.mp3" length="6930642" type="audio/mpeg"/>
+<itunes:episode>102</itunes:episode><itunes:duration>866</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item><item><title>第100回 三島億二郎「戦に反対した男は、なぜ河井継之助に従ったのか ―― 戦のあとの町に灯りをともす」</title>
 <link>https://ijin-no-sentaku.pages.dev/ep/101/</link><guid isPermaLink="false">ijin-no-sentaku-ep101</guid>
 <pubDate>Sat, 26 Dec 2026 19:41:00 +0900</pubDate><description><![CDATA[1868年、越後の長岡藩は新政府軍との交渉が決裂し、戦いへ向かった。藩士の三島億二郎は、もともと戦争に反対していたが、河井継之助のもとで戦う道を選ぶ。戦のあと、三島は大参事として、学校、病院、銀行など、町が将来も生きていくための仕組みづくりに関わっていく。あなたなら、何を選び、何を残しますか？
 
