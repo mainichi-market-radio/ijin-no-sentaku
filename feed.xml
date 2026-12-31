@@ -5,7 +5,17 @@
 <description><![CDATA[歴史上の人物が、迷い、選び、行動し、その選択が運命をどう変えたのか。人物が置かれた状況、欲望、恐れ、信念、そして結果を、案内役のカズキと問い役のリサの掛け合いで物語としてたどる音声番組です。歴史が得意でなくても大丈夫。物語を追ううちに、その時代のことも自然に分かってきます。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://mainichi-market-radio.github.io/ijin-no-sentaku/cover.jpg"/><itunes:category text="History"/><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>第105回 ヴィクトール・フランクル「逃げられる切符を、置いてきた人」</title>
+<item><title>第106回 塙保己一「目で読めない本を、版木に刻む」</title>
+<link>https://ijin-no-sentaku.pages.dev/ep/107/</link><guid isPermaLink="false">ijin-no-sentaku-ep107</guid>
+<pubDate>Thu, 31 Dec 2026 19:47:00 +0900</pubDate><description><![CDATA[7歳で視力を失った塙保己一は、34歳のとき、貴重な文献を版木に彫って出版する道を選んだ。全国に散らばる本を探し、多くの人の力を借りて進めた『群書類従』は、約40年をかけて完成する。一方で、借金は息子が引き継いだと伝えられている。自分では読めない本を、なぜ後の世に残そうとしたのか。
+
+ご注意：本編には、自ら命を絶とうと思いつめた経験に触れる場面があります。
+
+台本は、史料や研究をもとにAIが作成し、史実の確認と表現の審査を経て、AI音声で読み上げています。
+登場するカズキとリサは架空の人物です。実在の人物の声や話し方をまねたものではありません。
+史料から分からないこと（人物の心の中など）は断定せず、研究者の間で見方が分かれている点はそのように紹介しています。]]></description>
+<enclosure url="https://mainichi-market-radio.github.io/ijin-no-sentaku/episodes/ep107.mp3" length="10516732" type="audio/mpeg"/>
+<itunes:episode>106</itunes:episode><itunes:duration>1315</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item><item><title>第105回 ヴィクトール・フランクル「逃げられる切符を、置いてきた人」</title>
 <link>https://ijin-no-sentaku.pages.dev/ep/106/</link><guid isPermaLink="false">ijin-no-sentaku-ep106</guid>
 <pubDate>Wed, 30 Dec 2026 19:46:00 +0900</pubDate><description><![CDATA[アメリカへ逃れることのできるビザを手にしながら、ウィーンに残ることを選んだ精神科医、ヴィクトール・フランクル。その選択の先に待っていたのは、強制収容所での生活と、大切な家族との別れだった。名著『夜と霧』は、なぜ今も世界中で読み継がれているのか。一人の精神科医の決断から、人間の生き方を考える。
 
